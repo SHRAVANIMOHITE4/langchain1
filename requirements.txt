@@ -1,0 +1,4 @@
+langchain_core
+langchain-community
+torch
+transformers
